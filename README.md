@@ -4,6 +4,8 @@ A polished, bilingual (English / Persian) QR code generator that runs entirely i
 
 **Live demo:** https://amirmohamadfathi.github.io/qr-code-generator/
 
+![QR Code Generator preview](assets/screenshot.png)
+
 ## Features
 
 - **Six content types** with proper payload formatting:
