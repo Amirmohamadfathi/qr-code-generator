@@ -2,7 +2,7 @@
 
 A polished, bilingual (English / Persian) QR code generator that runs entirely in the browser. Create QR codes for URLs and text, Wi-Fi networks, email, phone numbers, SMS messages, and vCard contacts — with live preview, custom colors and sizes, PNG download, and a local history of your recent codes.
 
-**Live demo:** https://amirmohamadfathi.github.io/qr-code-generator/
+**Live demo:** https://hell-developer.github.io/qr-code-generator/
 
 ![QR Code Generator preview](assets/screenshot.png)
 
@@ -35,7 +35,7 @@ A polished, bilingual (English / Persian) QR code generator that runs entirely i
 No build step is required. Clone the repository and open `index.html`, or serve the folder with any static server:
 
 ```bash
-git clone https://github.com/Amirmohamadfathi/qr-code-generator.git
+git clone https://github.com/hell-developer/qr-code-generator.git
 cd qr-code-generator
 python3 -m http.server 8000
 # open http://localhost:8000
@@ -58,10 +58,10 @@ The payload builders in `js/app.js` (`buildWifiPayload`, `buildVcardPayload`, �
 
 ## Author
 
-**Amir Mohammad Fathi** — Computer Engineering student & Android developer
+**AF Developer** — Computer Engineering student & Android developer
 
-- GitHub: [@Amirmohamadfathi](https://github.com/Amirmohamadfathi)
-- Telegram: [@amiir_fathi](https://t.me/amiir_fathi)
+- GitHub: [@hell-developer](https://github.com/hell-developer)
+- Telegram: [@postkandi_vpn](https://t.me/postkandi_vpn)
 
 ## License
 
@@ -88,19 +88,19 @@ Released under the [MIT License](LICENSE).
 ### اجرای پروژه
 
 ```bash
-git clone https://github.com/Amirmohamadfathi/qr-code-generator.git
+git clone https://github.com/hell-developer/qr-code-generator.git
 cd qr-code-generator
 python3 -m http.server 8000
 ```
 
-سپس نشانی `http://localhost:8000` را در مرورگر باز کنید، یا نسخه آنلاین را ببینید: https://amirmohamadfathi.github.io/qr-code-generator/
+سپس نشانی `http://localhost:8000` را در مرورگر باز کنید، یا نسخه آنلاین را ببینید: https://hell-developer.github.io/qr-code-generator/
 
 ### نویسنده
 
-**امیرمحمد فتحی** — دانشجوی مهندسی کامپیوتر و توسعه‌دهنده اندروید
+**AF Developer** — دانشجوی مهندسی کامپیوتر و توسعه‌دهنده اندروید
 
-- گیت‌هاب: [@Amirmohamadfathi](https://github.com/Amirmohamadfathi)
-- تلگرام: [@amiir_fathi](https://t.me/amiir_fathi)
+- گیت‌هاب: [@hell-developer](https://github.com/hell-developer)
+- تلگرام: [@postkandi_vpn](https://t.me/postkandi_vpn)
 
 این پروژه با مجوز MIT منتشر شده است.
 
